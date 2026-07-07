@@ -1,0 +1,33 @@
+name: facility_request_app
+description: "BatStateU Alangilan Facility Reservation and Maintenance Request System"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
+    - assets/images/logo2.png
+    - assets/images/bg.png
+
+
+  # If you add a real Spartan helmet logo image later,
+  # save it as: assets/images/spartan_logo.png
+  # then uncomment the lines below:
+  # assets:
+  #   - assets/images/spartan_logo.png
